@@ -3,6 +3,28 @@
     <channel>
         <title>Actvt</title>
         <item>
+            <title>1.4.21</title>
+            <pubDate>Tue, 01 Dec 2026 10:16:45 +0000</pubDate>
+            <link>https://oye-collective.github.io/actvt-macos-releases/</link>
+            <sparkle:phasedRolloutInterval>43200</sparkle:phasedRolloutInterval>
+            <sparkle:version>1.4.21</sparkle:version>
+            <sparkle:shortVersionString>1.4.21</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.5</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text"><![CDATA[Improved
+• Actvt now keeps track of how much memory each agent session holds, next to its CPU, so agents asking Actvt about your Mac can see which session is using the memory
+• The "Notify about" checkboxes in Settings › General sit in an even grid at any window size
+
+Fixed
+• The Unlock sheet that opens from a Premium feature now has a Purchase License button, so you don't have to hunt for the licence screen to buy
+• On the home view, the Network card no longer cuts the incoming rate short when both rates are long
+• On the home view, the top row of cards now lines up with the Agent Actvt card below it at every window size
+• In the Monitor tab, port numbers and PIDs show as written (4096, not 4,096), and the page lines up with the other tabs
+• In the Icons gallery, animation names show in full instead of being cut in the middle
+• The open-source privacy scan package publishes with each release again
+]]></description>
+            <enclosure url="https://github.com/oye-collective/actvt-macos-releases/releases/download/v1.4.21/Actvt-1.4.21.dmg" length="20270592" type="application/octet-stream" sparkle:edSignature="w1jrRxLO7YhP3p+zZh6+CoRwD2zZ1ym8o8dEu/x2AotdBH8+QlfV1RhMgaL//rI/RoNv5Lhhn2y7j+q0+joSDA=="/>
+        </item>
+        <item>
             <title>1.4.20</title>
             <pubDate>Wed, 25 Nov 2026 11:33:28 +0000</pubDate>
             <link>https://oye-collective.github.io/actvt-macos-releases/</link>
@@ -41,22 +63,6 @@ Improved
 • A new or offline install prices long Codex prompts at their higher rate before it's fetched the latest prices
 ]]></description>
             <enclosure url="https://github.com/oye-collective/actvt-macos-releases/releases/download/v1.4.19/Actvt-1.4.19.dmg" length="20193719" type="application/octet-stream" sparkle:edSignature="GjJZFMJfL7rhlddxcwvEpAiJvnigNCDn7h+rP5B4PepUD3EgsdWqaTk4T60S+gu5SdiWlB/9BfdYs5gj3MERDQ=="/>
-        </item>
-        <item>
-            <title>1.4.18</title>
-            <pubDate>Mon, 23 Nov 2026 11:30:08 +0000</pubDate>
-            <link>https://oye-collective.github.io/actvt-macos-releases/</link>
-            <sparkle:phasedRolloutInterval>43200</sparkle:phasedRolloutInterval>
-            <sparkle:version>1.4.18</sparkle:version>
-            <sparkle:shortVersionString>1.4.18</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.5</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[New
-• A loop that stops at a permission prompt now reads Waiting for input on the Loops card, right away, instead of working for hours. A loop whose agent is still running but has written nothing for 90 minutes reads Stalled. The card's header counts both with the overdue loops. Hosts get this with actvt-cli 0.13.0
-
-Improved
-• A Claude Code session you named with /rename shows that name in Actvt, in the sessions list, its transcript, Remote Sessions and MCP. A rename late in a long session counts too. Clearing the name brings back Claude's own title, and a name you gave the session in Actvt still comes first. Hosts get this with actvt-cli 0.13.0
-]]></description>
-            <enclosure url="https://github.com/oye-collective/actvt-macos-releases/releases/download/v1.4.18/Actvt-1.4.18.dmg" length="20122196" type="application/octet-stream" sparkle:edSignature="+l7kX+hlv9VF1IhxpRsbTE7O1LTIP/Q/+3GyInP6NE/NJnKYOCrYL2kgwPYx/utFH2QefKNhjpNjDczDGsVvAw=="/>
         </item>
     </channel>
 </rss>
