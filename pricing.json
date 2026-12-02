@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-11-19",
+  "updatedAt": "2026-12-02",
   "currency": "USD",
   "perMillionTokens": {
     "gpt-6.2-astra": {
@@ -53,11 +53,11 @@
       "cacheRead": 0.01
     },
     "gpt-5.6-sol": {
-      "input": 4.0,
-      "output": 20.0,
+      "input": 5.0,
+      "output": 30.0,
       "cacheWrite5m": 0.0,
       "cacheWrite1h": 0.0,
-      "cacheRead": 0.4
+      "cacheRead": 0.5
     },
     "gpt-5.6-terra": {
       "input": 2.0,
@@ -462,11 +462,11 @@
     "gpt-5.6-sol": {
       "aboveTokens": 272000,
       "rate": {
-        "input": 8.0,
-        "output": 30.0,
+        "input": 10.0,
+        "output": 45.0,
         "cacheWrite5m": 0.0,
         "cacheWrite1h": 0.0,
-        "cacheRead": 0.8
+        "cacheRead": 1.0
       }
     },
     "gpt-5.6-terra": {
