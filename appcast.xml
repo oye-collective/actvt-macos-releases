@@ -3,6 +3,29 @@
     <channel>
         <title>Actvt</title>
         <item>
+            <title>1.4.23</title>
+            <pubDate>Sat, 05 Dec 2026 17:01:07 +0000</pubDate>
+            <link>https://oye-collective.github.io/actvt-macos-releases/</link>
+            <sparkle:phasedRolloutInterval>43200</sparkle:phasedRolloutInterval>
+            <sparkle:version>1.4.23</sparkle:version>
+            <sparkle:shortVersionString>1.4.23</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.5</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text"><![CDATA[New
+• Guided tours in More. Getting started, plus lessons you do for real on your own Mac. Start a loop and watch the Overview's Loops card pick it up, then stop it. Have Claude Code leave a dev server running, find it under Left running and stop it. Make the menu-bar icon yours with a built-in animation and then your own Lottie file. Each lesson shows you the shortcut that opens what you need, ticks off a step when you've done it, and links its tutorial on actvt.io. The welcome's last page points you there
+• The tour's card can be dragged anywhere, and stays where you put it until the lesson ends
+
+Improved
+• Left running lists a server an agent started with nohup, which used to show only under Orphaned ports. Its CPU and memory count toward that agent while it runs
+
+Fixed
+• Switching between light and dark no longer puts a square behind the menu-bar icon
+• Warning text in light mode is easier to read, starting with the Orphaned and Left running filters in Monitor
+• Costliest turns on the Overview open their session when the turn ran on a Remote Sessions host, so the tour's "Where did my money go?" step works on every Mac
+• Sessions in "While you were away" that ran on another machine now open, and show their spend
+]]></description>
+            <enclosure url="https://github.com/oye-collective/actvt-macos-releases/releases/download/v1.4.23/Actvt-1.4.23.dmg" length="20776031" type="application/octet-stream" sparkle:edSignature="neFZhMtH+TLjw1NGh0kQAXjfyffO4rDSirM6dKX1q+VZEeluw/FPuKI990+Nz8hvKlCoYUyCD+S6x+mwB6DMAw=="/>
+        </item>
+        <item>
             <title>1.4.22</title>
             <pubDate>Wed, 02 Dec 2026 16:17:37 +0000</pubDate>
             <link>https://oye-collective.github.io/actvt-macos-releases/</link>
@@ -55,28 +78,6 @@ Fixed
 • The open-source privacy scan package publishes with each release again
 ]]></description>
             <enclosure url="https://github.com/oye-collective/actvt-macos-releases/releases/download/v1.4.21/Actvt-1.4.21.dmg" length="20270592" type="application/octet-stream" sparkle:edSignature="w1jrRxLO7YhP3p+zZh6+CoRwD2zZ1ym8o8dEu/x2AotdBH8+QlfV1RhMgaL//rI/RoNv5Lhhn2y7j+q0+joSDA=="/>
-        </item>
-        <item>
-            <title>1.4.20</title>
-            <pubDate>Wed, 25 Nov 2026 11:33:28 +0000</pubDate>
-            <link>https://oye-collective.github.io/actvt-macos-releases/</link>
-            <sparkle:phasedRolloutInterval>43200</sparkle:phasedRolloutInterval>
-            <sparkle:version>1.4.20</sparkle:version>
-            <sparkle:shortVersionString>1.4.20</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.5</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[New
-• Remote sessions now show when they're waiting on you, the same way sessions on this Mac do. A Claude Code session on another machine that's asking for permission or sitting at its prompt shows as waiting within a minute. Hosts get this with actvt-cli 0.15.0
-
-Improved
-• The privacy scan now catches Groq, xAI, Replicate, Linear, DigitalOcean, Shopify, Supabase, Postman, Notion, Grafana, Databricks and Doppler tokens even when they're pasted on their own, with no name next to them. Your existing sessions are checked again once, in about ten seconds
-• The Claude card shows what you've spent on usage credits even when you haven't set a monthly limit, and on plans that only use credits
-• Opening Actvt checks each remote host once instead of three times in the same second
-
-Fixed
-• A Codex thread you rolled back no longer shows up as two sessions, one of them untitled, and the turn you undid is gone from it
-• On the home view, the CPU tile no longer sits right against the Agent Actvt card below it
-]]></description>
-            <enclosure url="https://github.com/oye-collective/actvt-macos-releases/releases/download/v1.4.20/Actvt-1.4.20.dmg" length="20247700" type="application/octet-stream" sparkle:edSignature="hphQtj2xrlnrNIr4UA8Cyt0tmCX5dAJqDYH2v6QJPun28IsLwJCFVZay+35MLSTEI1yGaKb3LERUgMvQDhEECw=="/>
         </item>
     </channel>
 </rss>
