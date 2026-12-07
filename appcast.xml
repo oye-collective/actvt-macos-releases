@@ -3,6 +3,27 @@
     <channel>
         <title>Actvt</title>
         <item>
+            <title>1.4.24</title>
+            <pubDate>Mon, 07 Dec 2026 13:42:50 +0000</pubDate>
+            <link>https://oye-collective.github.io/actvt-macos-releases/</link>
+            <sparkle:phasedRolloutInterval>43200</sparkle:phasedRolloutInterval>
+            <sparkle:version>1.4.24</sparkle:version>
+            <sparkle:shortVersionString>1.4.24</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.5</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text"><![CDATA[New
+• The session browser's Projects list shows the eight you've used most recently, with Show all for the rest, so Agents is never far down the sidebar. It remembers which way you left it
+
+Improved
+• When the Overview's Loops card keeps ended loops behind Show all, its button says how many, so a loop that stopped is never out of sight without a word
+• If you share anonymous usage data, Actvt now counts which guided lessons get started and how far each one gets. Nothing about your sessions, files or machine goes with it, and Settings › Privacy turns it off
+
+Fixed
+• A project's Setup in the session browser scrolls when it's long, and no longer pushes the browser's header and sessions out of the window
+• In the light theme, links, values and the red and green marks are dark enough to read
+]]></description>
+            <enclosure url="https://github.com/oye-collective/actvt-macos-releases/releases/download/v1.4.24/Actvt-1.4.24.dmg" length="20809932" type="application/octet-stream" sparkle:edSignature="VR4sxNNkMwS/EAH0xolq0ab/PeNEUSwxa7sKPpZj2fGU/eW8x4z5zoFqNvRKsrG/fNxHfw35q0oexzJ1O2bFCg=="/>
+        </item>
+        <item>
             <title>1.4.23</title>
             <pubDate>Sat, 05 Dec 2026 17:01:07 +0000</pubDate>
             <link>https://oye-collective.github.io/actvt-macos-releases/</link>
@@ -56,28 +77,6 @@ Fixed
 • With masking on, the transcript outline's previews are masked too
 ]]></description>
             <enclosure url="https://github.com/oye-collective/actvt-macos-releases/releases/download/v1.4.22/Actvt-1.4.22.dmg" length="20719345" type="application/octet-stream" sparkle:edSignature="V1heh2F4UJ7JsDRaEelJrCpZ5uzQJY4fR00CXy1D0WhwGP+u7NC+ep9y2NsmIS2pzyFKCFtihpZNzexeCvw2AA=="/>
-        </item>
-        <item>
-            <title>1.4.21</title>
-            <pubDate>Tue, 01 Dec 2026 10:16:45 +0000</pubDate>
-            <link>https://oye-collective.github.io/actvt-macos-releases/</link>
-            <sparkle:phasedRolloutInterval>43200</sparkle:phasedRolloutInterval>
-            <sparkle:version>1.4.21</sparkle:version>
-            <sparkle:shortVersionString>1.4.21</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.5</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[Improved
-• Actvt now keeps track of how much memory each agent session holds, next to its CPU, so agents asking Actvt about your Mac can see which session is using the memory
-• The "Notify about" checkboxes in Settings › General sit in an even grid at any window size
-
-Fixed
-• The Unlock sheet that opens from a Premium feature now has a Purchase License button, so you don't have to hunt for the licence screen to buy
-• On the home view, the Network card no longer cuts the incoming rate short when both rates are long
-• On the home view, the top row of cards now lines up with the Agent Actvt card below it at every window size
-• In the Monitor tab, port numbers and PIDs show as written (4096, not 4,096), and the page lines up with the other tabs
-• In the Icons gallery, animation names show in full instead of being cut in the middle
-• The open-source privacy scan package publishes with each release again
-]]></description>
-            <enclosure url="https://github.com/oye-collective/actvt-macos-releases/releases/download/v1.4.21/Actvt-1.4.21.dmg" length="20270592" type="application/octet-stream" sparkle:edSignature="w1jrRxLO7YhP3p+zZh6+CoRwD2zZ1ym8o8dEu/x2AotdBH8+QlfV1RhMgaL//rI/RoNv5Lhhn2y7j+q0+joSDA=="/>
         </item>
     </channel>
 </rss>
