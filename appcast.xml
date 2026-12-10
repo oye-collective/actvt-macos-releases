@@ -3,6 +3,22 @@
     <channel>
         <title>Actvt</title>
         <item>
+            <title>1.4.25</title>
+            <pubDate>Thu, 10 Dec 2026 18:25:58 +0000</pubDate>
+            <link>https://oye-collective.github.io/actvt-macos-releases/</link>
+            <sparkle:phasedRolloutInterval>43200</sparkle:phasedRolloutInterval>
+            <sparkle:version>1.4.25</sparkle:version>
+            <sparkle:shortVersionString>1.4.25</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.5</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text"><![CDATA[Improved
+• Actvt stays smooth with thousands of sessions. On a Mac with 5,000 of them, scrolling the session list, a long transcript or a session full of sub-agents no longer stutters the way it did
+• The first launch on a big history settles in seconds instead of a minute, and the meaning-search catch-up runs on about one core instead of nearly four, so your Mac stays quiet while it works
+• Meaning search answers about four times faster, with the same results
+• Sessions fill in as soon as you stop scrolling, even after a fast flick through a long list
+]]></description>
+            <enclosure url="https://github.com/oye-collective/actvt-macos-releases/releases/download/v1.4.25/Actvt-1.4.25.dmg" length="20803205" type="application/octet-stream" sparkle:edSignature="ypQICHUJ3WNrreOUJjPpFHljfE4SU4dj9xkN1w3o9Chz465Fvt3wVvADYScoutsB2LSIHhoMILWk2IiFKvXFBg=="/>
+        </item>
+        <item>
             <title>1.4.24</title>
             <pubDate>Mon, 07 Dec 2026 13:42:50 +0000</pubDate>
             <link>https://oye-collective.github.io/actvt-macos-releases/</link>
@@ -45,38 +61,6 @@ Fixed
 • Sessions in "While you were away" that ran on another machine now open, and show their spend
 ]]></description>
             <enclosure url="https://github.com/oye-collective/actvt-macos-releases/releases/download/v1.4.23/Actvt-1.4.23.dmg" length="20776031" type="application/octet-stream" sparkle:edSignature="neFZhMtH+TLjw1NGh0kQAXjfyffO4rDSirM6dKX1q+VZEeluw/FPuKI990+Nz8hvKlCoYUyCD+S6x+mwB6DMAw=="/>
-        </item>
-        <item>
-            <title>1.4.22</title>
-            <pubDate>Wed, 02 Dec 2026 16:17:37 +0000</pubDate>
-            <link>https://oye-collective.github.io/actvt-macos-releases/</link>
-            <sparkle:phasedRolloutInterval>43200</sparkle:phasedRolloutInterval>
-            <sparkle:version>1.4.22</sparkle:version>
-            <sparkle:shortVersionString>1.4.22</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.5</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[New
-• A first-run tour of three short missions, each finished by doing it. Hide and bring back Actvt from any app with ⌥T then the period key, find where your agents' money went on the Overview, and ask your agent about your Mac. Take it again any time from More
-• "While you were away" on the Overview. After time away from your Mac, one card says what your agents did meanwhile, which sessions finished, failed or are waiting on you, what it cost, how far your limits moved and how the Mac coped
-• How long your agents waited on you, on the Overview, by day and by project, from this Mac and your Remote Sessions hosts
-• How fast each model answers, in tokens per second. The Overview compares each model today with its last 14 days, and the menu card tells you on a day a model is clearly slower than usual
-• What your agents left running. The Monitor tab lists each process an agent left behind after its session ended, with what it started, its memory and CPU, and lets you stop it
-• Your Claude Code setup per project. In the session browser, a project has a Setup section with its hooks, MCP servers, plugins and skills, where each one is set, and what the last 7 days of transcripts say about each hook's runs
-• How much disk each agent's sessions take, beside its name in the session browser, with this week's growth and a Largest sort
-
-Improved
-• The Overview is sorted into three sections, Now, Spend and Activity, on a fixed grid, so every card keeps its place at any window size and Claude usage sits at the top
-• Back from anything you opened on the Overview returns to the Overview, with its date range as you left it
-• Context is measured against the point where Claude Code auto-compacts, read from your settings, so the meter and the "Context filling" alert match when it actually compacts
-• The high-CPU alert names the agent when the load is a build, a test run or a server it started
-• Usage alerts wait for a second reading before they fire, so one bad reading no longer sends "limit reached" and then "your limit reset"
-• The bundled price table is the December 2 one, for the moments before Actvt fetches the latest
-
-Fixed
-• The shortcut helper no longer asks for Accessibility at first launch. It asks only in the rare case the shortcut needs it
-• With masking on, a code block's Copy button copies the value as shown, masked
-• With masking on, the transcript outline's previews are masked too
-]]></description>
-            <enclosure url="https://github.com/oye-collective/actvt-macos-releases/releases/download/v1.4.22/Actvt-1.4.22.dmg" length="20719345" type="application/octet-stream" sparkle:edSignature="V1heh2F4UJ7JsDRaEelJrCpZ5uzQJY4fR00CXy1D0WhwGP+u7NC+ep9y2NsmIS2pzyFKCFtihpZNzexeCvw2AA=="/>
         </item>
     </channel>
 </rss>
