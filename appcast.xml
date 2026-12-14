@@ -3,6 +3,45 @@
     <channel>
         <title>Actvt</title>
         <item>
+            <title>1.4.26</title>
+            <pubDate>Mon, 14 Dec 2026 13:22:47 +0000</pubDate>
+            <link>https://oye-collective.github.io/actvt-macos-releases/</link>
+            <sparkle:phasedRolloutInterval>43200</sparkle:phasedRolloutInterval>
+            <sparkle:version>1.4.26</sparkle:version>
+            <sparkle:shortVersionString>1.4.26</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.5</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text"><![CDATA[New
+• When your Claude Code sessions message each other, Actvt shows it. A sent message reads as a message to that session, the inspector lists what each session sent and received and what the turns those messages started cost, and the session row counts them
+• One alert when sessions keep messaging each other with no prompt from you, so a pair of agents talking in circles doesn't run all night unseen
+• See the limit resets your Claude or Codex account holds, with a reminder the day before one expires
+• Copy any part of a transcript in one click, whether it's a turn, a prompt, a reply, a tool call or a range. Anything masked on screen stays masked in the copy
+• Dev servers your agents left open to the network get flagged in the Port Manager, with a filter and an alert
+• The Memory card reads memory pressure the way macOS does, instead of a percentage used
+• The memory alert names the session holding the memory, and live sessions show how much each one uses
+• Agents can ask Actvt whether Anthropic or OpenAI is having an outage
+• On the free plan, agents connected to Actvt get the last 72 hours of sessions instead of an upgrade message
+
+Improved
+• Left until auto-compact works for sessions on your other machines too, and Actvt no longer draws a compact line where Claude Code leaves the window to Anthropic
+• The Overview's Spend section fills in a fraction of the time on a big history
+• Agents listing your running sessions cost Actvt far less CPU, and every session they get back has the title you see
+• Settings › MCP says which app is holding Actvt's port when the server can't start, and stops telling you to reconnect after a new token, which Claude Code and Codex no longer need
+
+Fixed
+• A session's title masks a secret the same way its transcript does
+• Text Claude Code writes into a session (a skill's instructions, task notices, messages from other sessions) no longer shows or counts as your prompt
+• A session started with a slash command is named after the command instead of an ID
+• When your 5-hour limit resets but the weekly one is still used up, Actvt no longer says agents can run again
+• The limit-reached alert says when usage credits have started billing, instead of saying your agents are blocked
+• Actvt's own MCP port no longer reads as open to the network
+• Codex runs from the ChatGPT app's bundled copy are recognised as Codex
+• A new search starts at the top of the results, with the best matches in view
+• The spend alert posts as a spend alert, and its buttons work
+• Settings › General divides rows the same way on every card
+]]></description>
+            <enclosure url="https://github.com/oye-collective/actvt-macos-releases/releases/download/v1.4.26/Actvt-1.4.26.dmg" length="20980330" type="application/octet-stream" sparkle:edSignature="QidNglRoTBjAfvORnnoWF32xs042N3cDSCczsBxp1bAcyXzFg6RqH28mpH/ycutocZ9GVRU4dWG+HDTasLH+BQ=="/>
+        </item>
+        <item>
             <title>1.4.25</title>
             <pubDate>Thu, 10 Dec 2026 18:25:58 +0000</pubDate>
             <link>https://oye-collective.github.io/actvt-macos-releases/</link>
@@ -38,29 +77,6 @@ Fixed
 • In the light theme, links, values and the red and green marks are dark enough to read
 ]]></description>
             <enclosure url="https://github.com/oye-collective/actvt-macos-releases/releases/download/v1.4.24/Actvt-1.4.24.dmg" length="20809932" type="application/octet-stream" sparkle:edSignature="VR4sxNNkMwS/EAH0xolq0ab/PeNEUSwxa7sKPpZj2fGU/eW8x4z5zoFqNvRKsrG/fNxHfw35q0oexzJ1O2bFCg=="/>
-        </item>
-        <item>
-            <title>1.4.23</title>
-            <pubDate>Sat, 05 Dec 2026 17:01:07 +0000</pubDate>
-            <link>https://oye-collective.github.io/actvt-macos-releases/</link>
-            <sparkle:phasedRolloutInterval>43200</sparkle:phasedRolloutInterval>
-            <sparkle:version>1.4.23</sparkle:version>
-            <sparkle:shortVersionString>1.4.23</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.5</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[New
-• Guided tours in More. Getting started, plus lessons you do for real on your own Mac. Start a loop and watch the Overview's Loops card pick it up, then stop it. Have Claude Code leave a dev server running, find it under Left running and stop it. Make the menu-bar icon yours with a built-in animation and then your own Lottie file. Each lesson shows you the shortcut that opens what you need, ticks off a step when you've done it, and links its tutorial on actvt.io. The welcome's last page points you there
-• The tour's card can be dragged anywhere, and stays where you put it until the lesson ends
-
-Improved
-• Left running lists a server an agent started with nohup, which used to show only under Orphaned ports. Its CPU and memory count toward that agent while it runs
-
-Fixed
-• Switching between light and dark no longer puts a square behind the menu-bar icon
-• Warning text in light mode is easier to read, starting with the Orphaned and Left running filters in Monitor
-• Costliest turns on the Overview open their session when the turn ran on a Remote Sessions host, so the tour's "Where did my money go?" step works on every Mac
-• Sessions in "While you were away" that ran on another machine now open, and show their spend
-]]></description>
-            <enclosure url="https://github.com/oye-collective/actvt-macos-releases/releases/download/v1.4.23/Actvt-1.4.23.dmg" length="20776031" type="application/octet-stream" sparkle:edSignature="neFZhMtH+TLjw1NGh0kQAXjfyffO4rDSirM6dKX1q+VZEeluw/FPuKI990+Nz8hvKlCoYUyCD+S6x+mwB6DMAw=="/>
         </item>
     </channel>
 </rss>
