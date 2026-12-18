@@ -3,6 +3,46 @@
     <channel>
         <title>Actvt</title>
         <item>
+            <title>1.4.27</title>
+            <pubDate>Fri, 18 Dec 2026 11:39:34 +0000</pubDate>
+            <link>https://oye-collective.github.io/actvt-macos-releases/</link>
+            <sparkle:phasedRolloutInterval>43200</sparkle:phasedRolloutInterval>
+            <sparkle:version>1.4.27</sparkle:version>
+            <sparkle:shortVersionString>1.4.27</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.5</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text"><![CDATA[New
+• See which sessions are spending your current 5-hour window, under the limit bar
+• Sessions whose transcript Claude Code has cleaned up stay in your session list, with a note on when it went and how to keep transcripts longer
+• The context tooltip says where a session last auto-compacted
+• The low-memory alert fires on memory pressure, the way macOS judges it, instead of at 92% used. It now catches the slowdowns that happen well below that
+• Agents can't stop a database through Actvt's port tools. They're told to ask you instead, and you can still stop one yourself
+• A machine running an older actvt-cli says which features it's missing, so you know when to update it
+• Getting started's last page links to actvt.io/welcome
+
+Improved
+• The privacy scan catches tokens from 14 more services agents use, like LangSmith, Pinecone, Sentry and Heroku, even when they're pasted without a label
+• The privacy count and search cover tool inputs and results, the same as the inspector
+• A tool call's whole input shows in the inspector and gets scanned, not just its first 1,000 characters
+• Session collections list sessions from every machine, matching their totals
+• The Loops card uses far less CPU while the Overview is open
+• Agents reading your plan limits no longer make Actvt ask Anthropic and OpenAI again each time
+• The Memory card's pressure reading matches the rest of the app
+
+Fixed
+• Sessions started with a slash command keep their project, so the Loops card tells your loops apart
+• When errors come from an expired login, the alert tells you to sign in again instead of checking your connection
+• A session that ends on an expired login counts as ended on an error
+• A task notification shows as its summary and result, not raw XML
+• A message that couldn't be delivered no longer counts or shows as sent
+• A remote session's inspector shows the cost Actvt synced for it
+• Sessions in a project folder you deleted leave your totals too, instead of counting with no list showing them
+• The error-burst and loop alerts no longer offer mute buttons that did nothing
+• Monitor's filter chips no longer cover Open Activity Monitor
+• A guided tour step that's taller than the card no longer gets cut off
+]]></description>
+            <enclosure url="https://github.com/oye-collective/actvt-macos-releases/releases/download/v1.4.27/Actvt-1.4.27.dmg" length="21084119" type="application/octet-stream" sparkle:edSignature="8O6T2dSqHd4RQn7sOB3z4SmOVnNcvoMxaG9hKJox9sDzS+7NqGi7hl+7dKcEf2nOLQd2DUvq3ND2mBJHDz2JCA=="/>
+        </item>
+        <item>
             <title>1.4.26</title>
             <pubDate>Mon, 14 Dec 2026 13:22:47 +0000</pubDate>
             <link>https://oye-collective.github.io/actvt-macos-releases/</link>
@@ -56,27 +96,6 @@ Fixed
 • Sessions fill in as soon as you stop scrolling, even after a fast flick through a long list
 ]]></description>
             <enclosure url="https://github.com/oye-collective/actvt-macos-releases/releases/download/v1.4.25/Actvt-1.4.25.dmg" length="20803205" type="application/octet-stream" sparkle:edSignature="ypQICHUJ3WNrreOUJjPpFHljfE4SU4dj9xkN1w3o9Chz465Fvt3wVvADYScoutsB2LSIHhoMILWk2IiFKvXFBg=="/>
-        </item>
-        <item>
-            <title>1.4.24</title>
-            <pubDate>Mon, 07 Dec 2026 13:42:50 +0000</pubDate>
-            <link>https://oye-collective.github.io/actvt-macos-releases/</link>
-            <sparkle:phasedRolloutInterval>43200</sparkle:phasedRolloutInterval>
-            <sparkle:version>1.4.24</sparkle:version>
-            <sparkle:shortVersionString>1.4.24</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.5</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[New
-• The session browser's Projects list shows the eight you've used most recently, with Show all for the rest, so Agents is never far down the sidebar. It remembers which way you left it
-
-Improved
-• When the Overview's Loops card keeps ended loops behind Show all, its button says how many, so a loop that stopped is never out of sight without a word
-• If you share anonymous usage data, Actvt now counts which guided lessons get started and how far each one gets. Nothing about your sessions, files or machine goes with it, and Settings › Privacy turns it off
-
-Fixed
-• A project's Setup in the session browser scrolls when it's long, and no longer pushes the browser's header and sessions out of the window
-• In the light theme, links, values and the red and green marks are dark enough to read
-]]></description>
-            <enclosure url="https://github.com/oye-collective/actvt-macos-releases/releases/download/v1.4.24/Actvt-1.4.24.dmg" length="20809932" type="application/octet-stream" sparkle:edSignature="VR4sxNNkMwS/EAH0xolq0ab/PeNEUSwxa7sKPpZj2fGU/eW8x4z5zoFqNvRKsrG/fNxHfw35q0oexzJ1O2bFCg=="/>
         </item>
     </channel>
 </rss>
